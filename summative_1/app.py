@@ -2,7 +2,7 @@ from shiny import App, render, ui
 import pandas as pd
 import matplotlib.pyplot as plt
 
-df = pd.read_csv('summative/Data-Science-Summative/clean_data.csv')
+df = pd.read_csv('summative_1/clean_data.csv')
 
 app_ui = ui.page_fluid(
     ui.panel_title("Attendance Rate Dashboard", "Attendance App"),
